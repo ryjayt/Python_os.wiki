@@ -11,3 +11,10 @@ For the OS to work you must have Python 3.10 installed, Other version may work b
 
 ### How to use help
 `help {pram}` the {pram} is where you put the command you want help with Don't include the {}
+
+# Credit 
+[ANSI colour picker](https://www.lihaoyi.com/post/BuildyourownCommandLinewithANSIescapecodes.html#decorations)
+
+[Build your own command line](https://www.lihaoyi.com/post/BuildyourownCommandLinewithANSIescapecodes.html#decorations)
+
+[w3schools](https://www.w3schools.com/python/)
