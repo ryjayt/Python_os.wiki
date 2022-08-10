@@ -18,3 +18,5 @@ For the OS to work you must have Python 3.10 installed, Other version may work b
 [Build your own command line](https://www.lihaoyi.com/post/BuildyourownCommandLinewithANSIescapecodes.html#decorations)
 
 [w3schools](https://www.w3schools.com/python/)
+
+[Photo to Anis art](https://manytools.org/hacker-tools/convert-image-to-ansi-art)
