@@ -13,7 +13,7 @@ For the OS to work you must have Python 3.10 installed, Other version may work b
 `help {pram}` the {pram} is where you put the command you want help with Don't include the {}
 
 # Credit 
-[ANSI colour picker](https://www.lihaoyi.com/post/BuildyourownCommandLinewithANSIescapecodes.html#decorations)
+[ANSI colour picker](https://ansi.gabebanks.net)
 
 [Build your own command line](https://www.lihaoyi.com/post/BuildyourownCommandLinewithANSIescapecodes.html#decorations)
 
