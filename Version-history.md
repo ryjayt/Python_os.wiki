@@ -9,6 +9,7 @@ Added a boot screen
 Fixed booting problems
 Added a all item to show all commands to help menu 
 ## 0.1.0 One month update
+7/09/2022
 We have been around for one month But what's new?
 ### Fetchers
 Settings `beta`
