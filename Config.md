@@ -11,3 +11,8 @@ Auto update is a setting to automatically update the OS to the latest version. B
 Debug mode will show you each part of a command so if the OS is not booting or a command is not working we can help you find the problem 
 
 `DebugMode = Off` you can change debug mode to `on` or `off`
+
+### HasPython
+This is a pop up that will come up asking if you have python befor you run it. We have not implemented an auto turn of for this pop up yet so to turn it off you have to manualy do it
+
+`HasPython = no` this can be `yes` or `no`
